@@ -1,0 +1,29 @@
+# MQTT 配置
+mqtt:
+  # MQTT Broker 地址
+  broker-url: tcp://192.168.88.178:1883
+  # 客户端 ID
+  client-id: mqtt-demo-client
+  # 订阅的主题
+  topic: lps-test-topic
+  # 默认 QoS 等级（0: 最多一次, 1: 至少一次, 2: 仅一次）
+  default-qos: 1
+  # 连接超时时间（秒）
+  connection-timeout: 30
+  # 保持连接间隔（秒）
+  keep-alive-interval: 60
+  # 是否自动重连
+  automatic-reconnect: true
+  # 是否清除会话
+  clean-session: true
+
+# Spring Boot 应用配置
+spring:
+  application:
+    name: mqtt-demo
+
+# 服务器端口
+server:
+  port: 8080
+
+

@@ -1,0 +1,11 @@
+mqtt-demo
+ ├─ com.lps.mqttdemo
+ │   ├─ config
+ │   │   └─ MqttConfig.java           # MQTT连接配置类
+ │   ├─ publisher
+ │   │   └─ Publisher.java            # MQTT消息发布者
+ │   ├─ subscriber
+ │   │   └─ Subscriber.java           # MQTT消息订阅者
+ │   └─ MqttDemoApplication.java      # 启动类
+ └─ resources
+     └─ application.yml               # 配置文件
